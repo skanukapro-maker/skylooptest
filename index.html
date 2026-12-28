@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Skyloop · Software built for clearer skies</title>
+  <meta name="description" content="Skyloop is a three-person independent software studio in Sri Lanka building fast, calm, privacy-first tools, starting with Spender, an offline money manager.">
+  <meta name="theme-color" content="#4CAEEA">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Skyloop">
+  <meta property="og:title" content="Skyloop · Software built for clearer skies">
+  <meta property="og:description" content="Fast, calm, privacy-first tools from a three-person studio in Sri Lanka. Starting with Spender.">
+  <!-- Before launch: replace with the absolute URL, e.g. https://your-domain/4.png -->
+  <meta property="og:image" content="4.png">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M44 10A24 24 0 1 0 54 48A20 20 0 1 1 44 10Z' fill='%23008EE6'/%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="sky-hero.webp" type="image/webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"></noscript>
+
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function (d) {
+      d.classList.add('js');
+      // Skip the arrival animation on repeat views in the same tab.
+      try {
+        if (sessionStorage.getItem('sl-seen')) d.classList.add('skip-preload');
+        sessionStorage.setItem('sl-seen', '1');
+      } catch (e) {}
+      // If script.js never runs, show all content.
+      setTimeout(function () { if (!window.__skyloop) d.classList.remove('js'); }, 2500);
+    })(document.documentElement);
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+
+  <!-- Logo mark, traced from the Skyloop brand file -->
+  <svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="mark" viewBox="0 0 88.8 100"><path d="M18.1 28.7L17.5 30.5L17.5 31.7L17.2 31.9L17.2 33.1L16.6 34.8L16.6 36.3L16.3 36.5L16.3 38.6L16.1 38.8L16.1 46.6L16.3 46.8L16.3 49.5L16.6 49.7L16.9 53.2L17.8 55.4L18.1 57.5L18.9 59.1L19.2 60.6L20.1 62.0L20.1 62.7L22.4 67.0L25.8 71.8L29.6 75.9L30.0 75.9L34.5 79.9L38.5 82.5L44.5 85.4L51.4 87.4L57.2 88.0L57.4 88.2L64.9 88.2L65.2 88.0L68.4 87.7L62.0 87.5L61.8 87.2L58.0 86.9L55.2 86.0L54.0 86.0L49.1 84.3L48.3 83.7L47.7 83.7L41.9 80.9L35.9 76.8L29.5 70.7L29.5 70.3L27.2 67.8L24.9 64.4L24.3 62.9L23.7 62.4L21.4 57.5L19.7 52.6L19.1 48.8L18.6 47.5L18.3 43.4L18.0 43.2L18.0 36.8L17.7 36.6L17.7 35.1L18.0 34.8ZM32.2 2.0L23.6 6.0L17.3 10.6L11.5 16.4L11.5 16.8L9.2 19.3L4.3 27.6L4.3 28.2L2.9 31.0L2.0 33.6L2.0 34.8L1.1 37.1L1.1 38.3L0.6 39.9L0.6 41.7L0.3 41.9L0.3 45.2L0.0 45.4L0.0 53.5L0.3 53.7L0.6 58.4L0.9 58.6L1.1 61.5L1.7 62.6L2.0 64.7L3.2 68.1L7.2 76.1L11.5 82.2L17.0 87.7L17.3 87.7L20.1 90.3L24.4 93.1L26.5 94.0L28.7 95.4L29.4 95.4L30.2 96.0L31.7 96.3L33.9 97.4L34.8 97.4L36.8 98.3L39.1 98.6L40.5 99.1L44.0 99.4L44.2 99.7L46.9 99.7L47.1 100.0L54.9 100.0L55.1 99.7L57.5 99.7L57.7 99.4L60.4 99.4L60.6 99.1L62.1 99.1L63.4 98.6L65.8 98.3L66.6 97.7L67.5 97.7L70.1 96.8L70.9 96.3L71.5 96.3L77.8 93.1L80.4 91.1L81.6 90.5L83.8 88.5L84.2 88.5L86.7 85.9L87.0 85.9L87.1 85.5L88.5 84.4L88.8 83.7L83.9 86.9L83.2 86.9L79.0 88.9L74.1 90.3L73.2 90.3L73.0 90.6L72.0 90.6L71.8 90.9L70.3 90.9L70.1 91.2L64.6 91.5L64.4 91.8L64.1 91.5L63.8 91.8L60.6 91.8L60.4 91.5L57.7 91.5L57.5 91.2L53.4 90.9L53.2 90.6L52.0 90.6L51.8 90.3L48.5 89.7L47.5 89.2L46.5 89.2L38.2 85.4L35.4 83.4L34.5 83.2L30.8 80.0L30.5 80.0L25.4 75.0L25.4 74.6L23.2 72.1L20.9 68.7L20.3 67.2L19.7 66.7L19.1 64.9L18.6 64.4L18.6 63.7L17.7 62.4L15.4 55.2L15.4 54.0L14.8 52.3L14.8 50.3L14.6 50.0L14.6 48.0L14.3 47.7L14.3 37.6L14.6 37.4L15.1 30.8L15.7 29.7L16.3 26.5L16.8 25.7L18.0 21.9L20.6 17.0L24.0 12.1L29.3 6.8L29.7 6.8L31.9 4.8L35.9 2.2L40.6 0.1L39.4 0.0L38.3 0.6L37.1 0.6L36.0 1.1Z"/></symbol>
+  </svg>
+
+  <!-- 0. Arrival -->
+  <div class="preloader" aria-hidden="true">
+    <svg viewBox="-3 -3 94.8 106" width="72" height="80"><path pathLength="1" d="M18.1 28.7L17.5 30.5L17.5 31.7L17.2 31.9L17.2 33.1L16.6 34.8L16.6 36.3L16.3 36.5L16.3 38.6L16.1 38.8L16.1 46.6L16.3 46.8L16.3 49.5L16.6 49.7L16.9 53.2L17.8 55.4L18.1 57.5L18.9 59.1L19.2 60.6L20.1 62.0L20.1 62.7L22.4 67.0L25.8 71.8L29.6 75.9L30.0 75.9L34.5 79.9L38.5 82.5L44.5 85.4L51.4 87.4L57.2 88.0L57.4 88.2L64.9 88.2L65.2 88.0L68.4 87.7L62.0 87.5L61.8 87.2L58.0 86.9L55.2 86.0L54.0 86.0L49.1 84.3L48.3 83.7L47.7 83.7L41.9 80.9L35.9 76.8L29.5 70.7L29.5 70.3L27.2 67.8L24.9 64.4L24.3 62.9L23.7 62.4L21.4 57.5L19.7 52.6L19.1 48.8L18.6 47.5L18.3 43.4L18.0 43.2L18.0 36.8L17.7 36.6L17.7 35.1L18.0 34.8ZM32.2 2.0L23.6 6.0L17.3 10.6L11.5 16.4L11.5 16.8L9.2 19.3L4.3 27.6L4.3 28.2L2.9 31.0L2.0 33.6L2.0 34.8L1.1 37.1L1.1 38.3L0.6 39.9L0.6 41.7L0.3 41.9L0.3 45.2L0.0 45.4L0.0 53.5L0.3 53.7L0.6 58.4L0.9 58.6L1.1 61.5L1.7 62.6L2.0 64.7L3.2 68.1L7.2 76.1L11.5 82.2L17.0 87.7L17.3 87.7L20.1 90.3L24.4 93.1L26.5 94.0L28.7 95.4L29.4 95.4L30.2 96.0L31.7 96.3L33.9 97.4L34.8 97.4L36.8 98.3L39.1 98.6L40.5 99.1L44.0 99.4L44.2 99.7L46.9 99.7L47.1 100.0L54.9 100.0L55.1 99.7L57.5 99.7L57.7 99.4L60.4 99.4L60.6 99.1L62.1 99.1L63.4 98.6L65.8 98.3L66.6 97.7L67.5 97.7L70.1 96.8L70.9 96.3L71.5 96.3L77.8 93.1L80.4 91.1L81.6 90.5L83.8 88.5L84.2 88.5L86.7 85.9L87.0 85.9L87.1 85.5L88.5 84.4L88.8 83.7L83.9 86.9L83.2 86.9L79.0 88.9L74.1 90.3L73.2 90.3L73.0 90.6L72.0 90.6L71.8 90.9L70.3 90.9L70.1 91.2L64.6 91.5L64.4 91.8L64.1 91.5L63.8 91.8L60.6 91.8L60.4 91.5L57.7 91.5L57.5 91.2L53.4 90.9L53.2 90.6L52.0 90.6L51.8 90.3L48.5 89.7L47.5 89.2L46.5 89.2L38.2 85.4L35.4 83.4L34.5 83.2L30.8 80.0L30.5 80.0L25.4 75.0L25.4 74.6L23.2 72.1L20.9 68.7L20.3 67.2L19.7 66.7L19.1 64.9L18.6 64.4L18.6 63.7L17.7 62.4L15.4 55.2L15.4 54.0L14.8 52.3L14.8 50.3L14.6 50.0L14.6 48.0L14.3 47.7L14.3 37.6L14.6 37.4L15.1 30.8L15.7 29.7L16.3 26.5L16.8 25.7L18.0 21.9L20.6 17.0L24.0 12.1L29.3 6.8L29.7 6.8L31.9 4.8L35.9 2.2L40.6 0.1L39.4 0.0L38.3 0.6L37.1 0.6L36.0 1.1Z"/></svg>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <!-- 1. Navigation -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="logo" href="#top" aria-label="Skyloop home">
+        <svg class="logo__mark" width="28" height="32" aria-hidden="true"><use href="#mark"/></svg>
+        <span class="logo__word" aria-hidden="true"><span class="sky">Sky</span><span class="loop">loop</span></span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="#vision">Vision</a></li>
+        <li><a href="#spender">Spender</a></li>
+        <li><a href="#craft">Craft</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn--primary btn--small nav__cta" href="#spender">Explore Spender</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+    <div class="menu__inner">
+      <a href="#vision" style="--i:0">Vision</a>
+      <a href="#spender" style="--i:1">Spender</a>
+      <a href="#craft" style="--i:2">Craft</a>
+      <a href="#contact" style="--i:3">Contact</a>
+      <a class="btn btn--primary" href="#spender" style="--i:4">Explore Spender</a>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <!-- 2. Act I: Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="sky-layer" data-parallax="hero" aria-hidden="true">
+        <picture>
+          <source srcset="sky-hero.webp" type="image/webp">
+          <img class="sky-img" src="4.png" width="1536" height="1024" alt="Cumulus clouds in a blue sky" fetchpriority="high">
+        </picture>
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <p class="eyebrow rise" style="--d:0">Independent Software Studio · Sri Lanka</p>
+        <h1 id="hero-title" class="hero__title">
+          <span class="line"><span style="--d:1">Software built</span></span>
+          <span class="line"><span style="--d:2">for clearer skies.</span></span>
+        </h1>
+        <p class="hero__sub rise" style="--d:3">We craft fast, calm, and privacy-first tools designed for everyday life — starting with Spender.</p>
+        <div class="actions rise" style="--d:4">
+          <a class="btn btn--primary" href="#spender">Meet Spender</a>
+          <a class="btn btn--glass" href="#vision">Our Philosophy</a>
+        </div>
+      </div>
+
+      <div class="hero__foot">
+        <span>Est. 2026</span>
+        <span class="droplet" aria-hidden="true"><i></i></span>
+        <span>3-Person Studio</span>
+      </div>
+    </section>
+
+    <!-- 3. Act II: Philosophy -->
+    <section class="loop-section" id="vision" aria-labelledby="vision-title">
+      <h2 id="vision-title" class="sr-only">Our philosophy</h2>
+      <div class="loop-stage">
+        <svg class="watermark" aria-hidden="true" viewBox="0 0 88.8 100"><use href="#mark"/></svg>
+
+        <div class="chapters wrap">
+          <article class="chapter is-active" data-reveal>
+            <p class="eyebrow">01 / Clarity</p>
+            <h3>Quiet by design.</h3>
+            <p>No clutter, no dark patterns, no noise competing for your attention.</p>
+          </article>
+          <article class="chapter" data-reveal>
+            <p class="eyebrow">02 / Privacy</p>
+            <h3>Yours stays yours.</h3>
+            <p>Your data belongs on your device — encrypted locally, never harvested.</p>
+          </article>
+          <article class="chapter" data-reveal>
+            <p class="eyebrow">03 / Craft</p>
+            <h3>Engineered to feel effortless.</h3>
+            <p>Lightweight, fast, and built carefully by a focused team of three.</p>
+          </article>
+        </div>
+
+        <div class="dots" role="group" aria-label="Philosophy chapters">
+          <button type="button" aria-label="Chapter 1: Clarity" aria-current="step"><i></i></button>
+          <button type="button" aria-label="Chapter 2: Privacy"><i></i></button>
+          <button type="button" aria-label="Chapter 3: Craft"><i></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Act III: Spender -->
+    <section class="spender" id="spender" aria-labelledby="spender-title">
+      <div class="wrap spender__grid">
+        <div class="spender__copy">
+          <p class="badge" data-reveal>Flagship Release · In Active Development</p>
+          <h2 id="spender-title" class="spender__title" data-mask><span>Spender</span></h2>
+          <p class="spender__tagline" data-reveal>Offline. Encrypted. Open Source.</p>
+          <p class="lede" data-reveal>A personal money management app for your phone, built by Skyloop around one idea: your finances are yours, so they stay with you.</p>
+
+          <div class="tabs" role="tablist" aria-label="Spender features" data-reveal>
+            <span class="tabs__pill" aria-hidden="true"></span>
+            <button role="tab" type="button" id="tab-offline" aria-controls="panel-offline" aria-selected="true">100% Offline</button>
+            <button role="tab" type="button" id="tab-encrypt" aria-controls="panel-encrypt" aria-selected="false" tabindex="-1">Local Encryption</button>
+            <button role="tab" type="button" id="tab-open" aria-controls="panel-open" aria-selected="false" tabindex="-1">Open Source</button>
+          </div>
+          <div class="panels">
+            <p role="tabpanel" id="panel-offline" aria-labelledby="tab-offline" tabindex="0" class="is-active">Zero cloud dependency. Works reliably anywhere, even without internet.</p>
+            <p role="tabpanel" id="panel-encrypt" aria-labelledby="tab-encrypt" tabindex="0">On-device encrypted storage protecting every personal transaction.</p>
+            <p role="tabpanel" id="panel-open" aria-labelledby="tab-open" tabindex="0">Transparent codebase preparing for public GitHub release and Play Store launch.</p>
+          </div>
+
+          <div class="actions" data-reveal>
+            <a class="btn btn--primary" href="#contact">Get Launch Updates</a>
+            <a class="btn btn--glass" href="#github-status">GitHub &amp; Releases</a>
+          </div>
+        </div>
+
+        <figure class="device" data-reveal>
+          <div class="device__tilt">
+            <div class="phone">
+              <div class="phone__screen">
+                <span class="phone__island" aria-hidden="true"></span>
+
+                <div class="screen is-active" data-screen="tab-offline">
+                  <p class="screen__status"><i></i>Vault open · Offline</p>
+                  <p class="screen__title">Offline Vault Mode</p>
+                  <div class="balance">
+                    <span>This month's balance</span>
+                    <strong>Rs 84,250</strong>
+                  </div>
+                  <ul class="bars">
+                    <li><span>Food</span><b>Rs 18,400</b><i style="--v:.72"></i></li>
+                    <li><span>Transport</span><b>Rs 9,100</b><i style="--v:.38"></i></li>
+                    <li><span>Bills</span><b>Rs 14,750</b><i style="--v:.56"></i></li>
+                  </ul>
+                  <ul class="rows recent">
+                    <li><span>Recent</span></li>
+                    <li><span>Bus fare</span><b>Rs 120</b></li>
+                    <li><span>Groceries</span><b>Rs 2,450</b></li>
+                  </ul>
+                  <p class="screen__badge">Zero sync · stays on this phone</p>
+                </div>
+
+                <div class="screen" data-screen="tab-encrypt" aria-hidden="true">
+                  <p class="screen__status"><i></i>Protected</p>
+                  <p class="screen__title">Encryption Shield</p>
+                  <svg class="shield" viewBox="0 0 64 72" aria-hidden="true"><path d="M32 3 59 13v21c0 18-12 29-27 35C17 63 5 52 5 34V13Z"/><path d="m20 35 9 9 16-18"/></svg>
+                  <ul class="rows">
+                    <li><span>Transactions</span><b>Encrypted</b></li>
+                    <li><span>Categories</span><b>Encrypted</b></li>
+                    <li><span>Balances</span><b>Encrypted</b></li>
+                  </ul>
+                  <p class="screen__badge">Encrypted on device</p>
+                </div>
+
+                <div class="screen" data-screen="tab-open" aria-hidden="true">
+                  <p class="screen__status"><i></i>Transparent</p>
+                  <p class="screen__title">Open-Source Audit View</p>
+                  <ul class="rows rows--mono">
+                    <li><span>network_requests</span><b>0</b></li>
+                    <li><span>ad_sdks</span><b>none</b></li>
+                    <li><span>telemetry</span><b>none</b></li>
+                    <li><span>cloud_sync</span><b>off</b></li>
+                  </ul>
+                  <ul class="rows">
+                    <li><span>GitHub release</span><b>Preparing</b></li>
+                    <li><span>Play Store</span><b>Preparing</b></li>
+                  </ul>
+                  <p class="screen__badge">Built to be inspected</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figcaption>Interface preview with sample data</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 5. Act IV: Principles -->
+    <section class="craft" id="craft" aria-labelledby="craft-title">
+      <div class="wrap">
+        <p class="eyebrow" data-reveal>Engineering principles</p>
+        <h2 id="craft-title" class="section-title" data-mask><span>How we build.</span></h2>
+        <div class="bento">
+          <article class="card card--wide" data-reveal>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.1Q11.3 5 12 5c6 0 9.500 7 9.500 7a17 17 0 0 1-3 3.900M6.500 6.600C4 8.400 2.500 12 2.500 12s3.500 7 9.500 7q2.200 0 4-1"/></svg>
+            <h3>Zero Tracking</h3>
+            <p>No ad SDKs, no hidden telemetry.</p>
+          </article>
+          <article class="card" data-reveal>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4C11 4 5 10 5 18v2m0-4c8 1 13-3 15-12M9 12h7"/></svg>
+            <h3>Featherweight Speed</h3>
+            <p>Sub-second responsiveness, clean native code.</p>
+          </article>
+          <article class="card" data-reveal>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1L19.500 7.500a2.100 2.100 0 0 0-3-3L5 16ZM14.500 6.500l3 3"/></svg>
+            <h3>Human-Crafted Design</h3>
+            <p>Minimal aesthetics crafted with intention.</p>
+          </article>
+          <article class="card" data-reveal>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3"/><circle cx="6" cy="16" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            <h3>Small Team, High Focus</h3>
+            <p>Co-founded and operated by 3 builders.</p>
+          </article>
+          <article class="card" data-reveal>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.500-5.800M20 4v4h-4"/></svg>
+            <h3>Open Evolution</h3>
+            <p>Shipping transparently toward GitHub and Play Store.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Act V: Interlude -->
+    <section class="interlude" aria-label="Studio quote">
+      <div class="sky-layer" data-parallax="band" aria-hidden="true">
+        <picture>
+          <source srcset="sky-hero.webp" type="image/webp">
+          <img class="sky-img" src="4.png" width="1536" height="1024" alt="Cumulus clouds in a blue sky" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="interlude__scrim" aria-hidden="true"></div>
+      <figure class="quote wrap" data-reveal>
+        <blockquote><p>“Good software should feel like stepping into open air — light, honest, and built to last.”</p></blockquote>
+        <figcaption>— Skyloop Studio</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <!-- 7. Act VI: Waitlist and footer -->
+  <footer class="dusk" id="contact">
+    <div class="wrap">
+      <section class="waitlist" aria-labelledby="waitlist-title" data-reveal>
+        <h2 id="waitlist-title" class="section-title">Be there at launch.</h2>
+        <p>Spender is in active development. Leave your email for launch news.</p>
+        <form class="form" novalidate>
+          <label for="email">Email address</label>
+          <div class="form__row">
+            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" spellcheck="false" placeholder="you@example.com" aria-describedby="email-msg" required>
+            <button class="btn btn--light" type="submit">Notify Me</button>
+          </div>
+          <p id="email-msg" class="form__msg" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <ul class="socials" aria-label="Skyloop online">
+        <li><a href="https://www.tiktok.com/@skylooplk" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4v11a4 4 0 1 1-4-4M14 4c.5 3 2.500 4.800 5.500 5"/></svg>
+          <span><b>TikTok</b>@skylooplk</span></a></li>
+        <li><a href="https://www.instagram.com/skylooplk" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg>
+          <span><b>Instagram</b>@skylooplk</span></a></li>
+        <li><a href="https://www.facebook.com/skylooplk" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-8h3l.5-3.500H14V7.500c0-1.100.5-2 2-2h1.700V2.700Q16.500 2.500 15.200 2.500c-2.800 0-4.700 1.700-4.700 4.600v2.400h-3V13h3v8Z"/></svg>
+          <span><b>Facebook</b>@skylooplk</span></a></li>
+        <li><a href="https://www.linkedin.com/company/theskyloop" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.500 10.500V17M7.500 7h.01M11.500 17v-6.500M11.500 13.500c0-4 5.500-4 5.500 0V17"/></svg>
+          <span><b>LinkedIn</b>Skyloop</span></a></li>
+        <!-- When the repository is public, replace this block with a link to it. -->
+        <li><p class="socials__soon" id="github-status">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg>
+          <span><b>GitHub</b>Spender Open Source · soon</span></p></li>
+      </ul>
+
+      <div class="footer-bar">
+        <a class="logo logo--dark" href="#top" aria-label="Skyloop home">
+          <svg class="logo__mark" width="28" height="32" aria-hidden="true"><use href="#mark"/></svg>
+          <span class="logo__word" aria-hidden="true"><span class="sky">Sky</span><span class="loop">loop</span></span>
+        </a>
+        <span>Sri Lanka</span>
+        <button class="to-top" type="button">Back to Top ↑</button>
+        <small>© 2026 Skyloop. All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
